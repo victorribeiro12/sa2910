@@ -260,6 +260,18 @@ textarea {
     color: #111;
 }
 
+/* Helper para botões lado a lado */
+.btn-group {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-group .btn {
+    width: 100%; /* Garante que os botões dividam o espaço */
+    text-align: center;
+    display: inline-block; /* Necessário para que <a> se comporte como bloco */
+}
+
 /* ==================== LISTA DE TAREFAS ==================== */
 .task-list {
     list-style-type: none;
